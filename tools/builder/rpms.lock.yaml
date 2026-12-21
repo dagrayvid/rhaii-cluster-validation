@@ -130,20 +130,6 @@ arches:
     name: pciutils-libs
     evr: 3.7.0-8.el9
     sourcerpm: pciutils-3.7.0-8.el9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/aarch64/appstream/os/Packages/l/libnl3-devel-3.11.0-1.el9.aarch64.rpm
-    repoid: rhel-9-for-aarch64-appstream-rpms
-    size: 117021
-    checksum: sha256:7f9fed9ab2d406c4025fadb1b244dda9cca0a58b8be9f001d51485c19a03b7d1
-    name: libnl3-devel
-    evr: 3.11.0-1.el9
-    sourcerpm: libnl3-3.11.0-1.el9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/aarch64/baseos/os/Packages/l/libnl3-cli-3.11.0-1.el9.aarch64.rpm
-    repoid: rhel-9-for-aarch64-baseos-rpms
-    size: 246157
-    checksum: sha256:7bc7d42569302cdc514d4e82b889d2d585bdf325c928eb23e4d65cdb7f5956d0
-    name: libnl3-cli
-    evr: 3.11.0-1.el9
-    sourcerpm: libnl3-3.11.0-1.el9.src.rpm
   source: []
   module_metadata: []
 - arch: x86_64
@@ -274,19 +260,5 @@ arches:
     name: pciutils-libs
     evr: 3.7.0-8.el9
     sourcerpm: pciutils-3.7.0-8.el9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/x86_64/appstream/os/Packages/l/libnl3-devel-3.11.0-1.el9.x86_64.rpm
-    repoid: rhel-9-for-x86_64-appstream-rpms
-    size: 117079
-    checksum: sha256:ec96a1a14989a1c925f7835a8eca71d72f58a2284d5d426bef03b8d0fc338600
-    name: libnl3-devel
-    evr: 3.11.0-1.el9
-    sourcerpm: libnl3-3.11.0-1.el9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/x86_64/baseos/os/Packages/l/libnl3-cli-3.11.0-1.el9.x86_64.rpm
-    repoid: rhel-9-for-x86_64-baseos-rpms
-    size: 246906
-    checksum: sha256:3825391ab5e4f930b503b80a41580edcac079fcd555dab6681331c97ca880e33
-    name: libnl3-cli
-    evr: 3.11.0-1.el9
-    sourcerpm: libnl3-3.11.0-1.el9.src.rpm
   source: []
   module_metadata: []
